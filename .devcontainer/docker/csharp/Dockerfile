@@ -1,4 +1,4 @@
-FROM node:26.13-trixie-slim AS node-env
+FROM node:26.14-trixie-slim AS node-env
 FROM mcr.microsoft.com/dotnet/sdk:10.0.403 AS dotnet-env
 
 COPY --from=node-env /usr/local/bin/node /usr/local/bin/node
